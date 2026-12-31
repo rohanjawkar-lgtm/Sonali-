@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en" class="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Universal AI Chat — Gemini Clone</title>
+  <!-- Tailwind CSS via CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          colors: {
+            gemini: {
+              bg: '#131314',
+              sidebar: '#1e1f20',
+              surface: '#282a2c',
+              hover: '#333537',
+              border: '#3c4043',
+              text: '#e3e3e3',
+              muted: '#9aa0a6',
+              accent: '#8ab4f8'
+            }
+          }
+        }
+      }
+    };
+  </script>
+  <!-- Marked.js for Markdown Rendering -->
+  <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+  <!-- Highlight.js for Code Syntax Highlighting -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/styles/github-dark.min.css" />
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/highlight.min.js"></script>
+  <style>
+    /* Custom Scrollbar */
+    ::-webkit-scrollbar { width: 8px; height: 8px; }
+    ::-webkit-scrollbar-track { background: transparent; }
+    ::-webkit-scrollbar-thumb { background: #3c4043; border-radius: 9999px; }
+    ::-webkit-scrollbar-thumb:hover { background: #5f6368; }
+
+    /* Markdown Prose Styles */
+    .prose p { margin-bottom: 0.75rem; line-height: 1.65; }
+    .prose p:last-child { margin-bottom: 0; }
+    .prose ul, .prose ol { margin: 0.5rem 0 0.75rem 1.5rem; list-style: revert; }
+    .prose li { margin-bottom: 0.25rem; }
+    .prose h1, .prose h2, .prose h3 { font-weight: 600; margin: 1rem 0 0.5rem; color: #ffffff; }
+    .prose h1 { font-size: 1.35rem; }
+    .prose h2 { font-size: 1.15rem; }
+    .prose h3 { font-size: 1.05rem; }
+    .prose a { color: #8ab4f8; text-decoration: underline; }
+    .prose blockquote { border-left: 3px solid #5f6368; padding-left: 0.9rem; color: #c4c7c5; margin: 0.75rem 0; }
+    .prose table { width: 100%; border-collapse: collapse; margin: 0.75rem 0; font-size: 0.9rem; }
+    .prose th, .prose td { border: 1px solid #3c4043; padding: 0.45rem 0.65rem; text-align: left; }
+    .prose th { background: #282a2c; }
+    .prose :not(pre) > code {
+      background: #2
